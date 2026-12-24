@@ -1,58 +1,57 @@
-### Blackwellcode · Graz, Austria
+# Blackwellcode
 
-I build software that runs on hardware I operate myself: Linux servers, Windows workstations and game clients.
-Each project ships with a README that someone else can follow without asking me, and with CI and tests wherever code runs unattended.
+I build software for machines I run myself: a stream archive on a Linux server, small Windows tools, and World of Warcraft addons.
+Graz, Austria. **Open to remote roles** in backend, Windows tooling and operations: [blackwellcode.site](https://blackwellcode.site)
 
-**Open to remote roles.** Contact: [blackwellcode.site](https://blackwellcode.site)
+## Projects
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Blackwellcode/streamvault"><img src="assets/streamvault.jpg" alt="StreamVault: record Twitch and YouTube live streams on your own server and replay them with chat"></a>
+<br><b><a href="https://github.com/Blackwellcode/streamvault">StreamVault</a></b><br>
+Records Twitch and YouTube live streams and plays them back next to their chat. Clips, access per user, optional cloud sync, web interface in 12 languages.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Blackwellcode/winsec-audit"><img src="assets/winsec-audit.jpg" alt="winsec-audit: 49 read-only security checks for Windows 10 and 11"></a>
+<br><b><a href="https://github.com/Blackwellcode/winsec-audit">winsec-audit</a></b><br>
+Shows what is open on a Windows PC and changes nothing. Compares a run with an earlier one and writes an HTML report. CI checks that the script stays read-only. <a href="https://github.com/Blackwellcode/winsec-audit/releases/latest">Download</a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/Blackwellcode/ultra-light-rgb-control"><img src="assets/ultra-light-rgb-control.jpg" alt="Ultra Light RGB Control: temperature on an AIO display and RGB lights"></a>
+<br><b><a href="https://github.com/Blackwellcode/ultra-light-rgb-control">Ultra Light RGB Control</a></b><br>
+Replaces the vendor suite for AIO display and RGB lights. 0.15&nbsp;% CPU and 58&nbsp;MB memory, measured with version 0.2.0 on a Ryzen 7 9800X3D.
+</td>
+<td valign="top">
+<a href="https://github.com/Blackwellcode/BlackwellUI"><img src="assets/BlackwellUI.jpg" alt="BlackwellUI: HUD and run analytics for Azeroth Survivors"></a>
+<br><b><a href="https://github.com/Blackwellcode/BlackwellUI">BlackwellUI</a></b><br>
+Damage meter, run clock, boss schedule and unit frames in one interface. 17 releases, 4,200 downloads (GitHub API, 2026-12-24).
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/Blackwellcode/ultima-leveling-xp"><img src="assets/ultima-leveling-xp.jpg" alt="Ultima Leveling XP: step-by-step leveling routes for WoW Forever"></a>
+<br><b><a href="https://github.com/Blackwellcode/ultima-leveling-xp">Ultima Leveling XP</a></b><br>
+Tells you the next step from level 1 to 60, for Alliance and Horde, with an arrow and a travel planner. Free on CurseForge and Wago.
+</td>
+<td valign="top">
+<a href="https://github.com/Blackwellcode/requiem-desktop"><img src="assets/requiem-desktop.jpg" alt="Requiem: gothic Windows 11 desktop theme"></a>
+<br><b><a href="https://github.com/Blackwellcode/requiem-desktop">Requiem</a></b><br>
+A Windows 11 theme with clock, dock, terminal and prompt in three accent colors. One script applies it, one takes it back.
+</td>
+</tr>
+</table>
 
-#### What I do
+## What I work with
 
-| | Focus | Where to see it |
-| :--- | :--- | :--- |
-| **Self-hosted backends** | Recording pipelines, background workers, Nginx in front of Python, Docker Compose or bare-metal installs | [streamvault](https://github.com/Blackwellcode/streamvault) |
-| **Windows tooling** | PowerShell and .NET 8 tools that are safe by design: read-only guarantees checked in CI, no vendor bloat | [winsec-audit](https://github.com/Blackwellcode/winsec-audit), [ultra-light-rgb-control](https://github.com/Blackwellcode/ultra-light-rgb-control) |
-| **Large UI codebases** | A Lua addon of 26k lines (including generated data tables) with a module system and 14 languages, maintained through 17 releases | [BlackwellUI](https://github.com/Blackwellcode/BlackwellUI) |
-
-#### Featured projects
-
-**[StreamVault](https://github.com/Blackwellcode/streamvault)** · Python, Flask, Streamlink, FFmpeg, Nginx, SQLite, Docker
-- *Problem:* Twitch and YouTube broadcasts and their chat disappear, and hosted archive services keep the data.
-- *Solution:* Four services (recorder, worker, live restream, web UI) on one Linux server. Flask checks access and Nginx delivers recordings through `X-Accel-Redirect`. A Twitch channel is restreamed only while someone watches it, with live segments on a RAM disk.
-- *Result:* Replay of a stream together with its chat, clips, per-user access, optional cloud sync, a web UI in 12 languages, 680 tests plus Docker, installer, upgrade and end-to-end playback checks in CI.
-
-**[BlackwellUI](https://github.com/Blackwellcode/BlackwellUI)** · Lua 5.0, WoW 1.12.1 client API, Python build tooling
-- *Problem:* The game's stock interface hides the numbers that decide a run: damage share, boss timers, spawn locations.
-- *Solution:* A modular HUD: a core registry drives every module through one ticker, options pages are generated from each module's declarations, and Python tools extract spell, icon and string tables from the game files.
-- *Result:* 200+ settings, 14 languages, 17 releases, 3,962 release downloads (GitHub API, 2026-11-25).
-
-**[winsec-audit](https://github.com/Blackwellcode/winsec-audit)** · PowerShell 5.1/7, GitHub Actions
-- *Problem:* Security audit scripts tend to "fix" things as they go, which no one wants to run on a production workstation.
-- *Solution:* 49 read-only checks across Defender, firewall, network, accounts, platform, logging and persistence, with Markdown and JSON reports.
-- *Result:* "Read-only" is enforced by CI on every commit: an AST guard with an allowlist, a self-test with 15 forbidden samples, and a runtime test that fingerprints system state before and after the run.
-
-**[Ultra Light RGB Control](https://github.com/Blackwellcode/ultra-light-rgb-control)** · C#, .NET 8, HidSharp, LibreHardwareMonitor, OpenRGB SDK
-- *Problem:* Showing CPU and GPU temperature on an AIO display and on RGB lighting normally means installing the vendor's suite.
-- *Solution:* One background process, started at boot as SYSTEM, reads the sensors, renders the LCD and drives the LEDs over HID, NVAPI I2C and the OpenRGB protocol. No save or EEPROM command is ever sent.
-- *Result:* 0.15 % CPU (whole system) and 58 MB private memory with the Classic theme (version 0.2.0), measured on a Ryzen 7 9800X3D.
-
-**[Requiem](https://github.com/Blackwellcode/requiem-desktop)** · Rainmeter, Windhawk, Windows Terminal, PowerShell
-- A complete Windows 11 desktop theme with a one-command install and a documented revert.
-
-#### Tech stack
-
-| Area | Technologies |
+| Area | Tools |
 | :--- | :--- |
-| Backend | Python (Flask, Babel), SQLite, C# / .NET 8 |
-| Media | FFmpeg, Streamlink, yt-dlp, HLS |
-| Infrastructure | Linux (Debian/Ubuntu), Nginx, systemd, Docker Compose, GitHub Actions |
-| Windows | PowerShell 5.1/7, scheduled tasks, HID and I2C device access |
-| Scripting and UI | Lua 5.0, Jinja templates, Rainmeter |
-| Not on GitHub | Next.js, TypeScript, self-hosted Supabase (PostgreSQL), Playwright |
+| **Backend and media** | Python, Flask, SQLite, FFmpeg, Streamlink, HLS |
+| **Servers** | Debian and Ubuntu, Nginx, systemd, Docker Compose, GitHub Actions |
+| **Windows** | PowerShell 5.1 and 7, C# with .NET 8, HID and I2C devices |
+| **Game addons** | Lua 5.0 and 5.1 for World of Warcraft clients |
+| **Not on GitHub** | Next.js, TypeScript, self-hosted Supabase (PostgreSQL), Playwright |
 
-#### How I work
-
-- I measure before I optimise. Performance figures in my READMEs come from real runs.
-- Safety rules live in tests: read-only guards, no device writes, no secrets in Git.
-- Documentation covers installation, configuration and how to undo it.
+Numbers in my READMEs come from real runs, with version and date.

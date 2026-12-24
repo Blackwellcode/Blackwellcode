@@ -1,0 +1,11 @@
+# Umgebungsvariablen (nur die Vorlage wird versioniert)
+.env*
+!.env.example
+
+# Lokale Claude-Arbeitsumgebung: das Repo ist öffentlich und erscheint als GitHub-Profil,
+# interne Pläne und Notizen gehören nicht hinein
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+docs/
+PROJECT_STATUS.md

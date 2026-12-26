@@ -56,6 +56,10 @@ A gothic Windows 11 desktop with clock, dock, terminal and prompt. One script pu
 
 I work with Python, Flask, SQLite, FFmpeg, Nginx, Docker and GitHub Actions; Kotlin with Compose; PowerShell and C# on .NET 8; Lua for addons. Outside GitHub also Next.js, TypeScript and PostgreSQL.
 
-If one of these is useful to you, a star helps others find it.
+## Support
+
+Everything here is free. If one of these is useful to you, a star helps others find it, and a coffee pays for the evenings that go into the next version.
+
+<a href="https://buymeacoffee.com/blackwellcode"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=0d1117" alt="Buy me a coffee" height="44"></a>
 
 <sub><sup>1</sup> Measured with version 0.2.0 on a Ryzen 7 9800X3D.</sub>

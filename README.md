@@ -1,57 +1,61 @@
-# Blackwellcode
+<a href="https://blackwellcode.site"><img src="assets/hero.svg" width="100%" alt="Blackwellcode: software for the machines I run myself. Behind the name, screenshots of the projects below move past."></a>
 
-I build software for machines I run myself: a stream archive on a Linux server, small Windows tools, and World of Warcraft addons.
+A stream archive on a Linux server, small Windows tools and World of Warcraft addons. Everything moving up there is a real screenshot of a project on this page.
+
 Graz, Austria. **Open to remote roles** in backend, Windows tooling and operations: [blackwellcode.site](https://blackwellcode.site)
 
-## Projects
+## StreamVault
+
+<a href="https://github.com/Blackwellcode/streamvault"><img src="assets/streamvault-apps.svg" width="100%" alt="StreamVault plays a recording next to its chat, in the browser and in the Android app"></a>
+
+**Live streams disappear. This keeps them, with the chat.** StreamVault records Twitch and YouTube on your own server and plays every recording back next to its chat. Cut clips, decide who may watch what, watch in the browser, on Android or on Windows.
+
+[**See the project**](https://github.com/Blackwellcode/streamvault) or [**download the apps**](https://github.com/Blackwellcode/streamvault/releases/latest)
+
+## More to try
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Blackwellcode/streamvault"><img src="assets/streamvault.jpg" alt="StreamVault: record Twitch and YouTube live streams on your own server and replay them with chat"></a>
-<br><b><a href="https://github.com/Blackwellcode/streamvault">StreamVault</a></b><br>
-Records Twitch and YouTube live streams and plays them back next to their chat. Clips, access per user, optional cloud sync, web interface in 12 languages.
+<a href="https://github.com/Blackwellcode/winsec-audit"><img src="assets/winsec.svg" width="100%" alt="winsec-audit: 49 read-only checks in ten areas"></a>
+<h3><a href="https://github.com/Blackwellcode/winsec-audit">winsec-audit</a></h3>
+How safe is this Windows PC? One script answers with 49 checks and a report, and changes nothing. A test on every commit proves that.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Blackwellcode/winsec-audit"><img src="assets/winsec-audit.jpg" alt="winsec-audit: 49 read-only security checks for Windows 10 and 11"></a>
-<br><b><a href="https://github.com/Blackwellcode/winsec-audit">winsec-audit</a></b><br>
-Shows what is open on a Windows PC and changes nothing. Compares a run with an earlier one and writes an HTML report. CI checks that the script stays read-only. <a href="https://github.com/Blackwellcode/winsec-audit/releases/latest">Download</a>
+<a href="https://github.com/Blackwellcode/ultra-light-rgb-control"><img src="assets/rgb.svg" width="100%" alt="Ultra Light RGB Control: themes for the AIO display with CPU and GPU temperature"></a>
+<h3><a href="https://github.com/Blackwellcode/ultra-light-rgb-control">Ultra Light RGB Control</a></h3>
+Twelve themes for the display on your CPU cooler, and lights that follow the temperature. 0.15&nbsp;% CPU and 58&nbsp;MB memory instead of a vendor suite.<sup>1</sup>
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/Blackwellcode/ultra-light-rgb-control"><img src="assets/ultra-light-rgb-control.jpg" alt="Ultra Light RGB Control: temperature on an AIO display and RGB lights"></a>
-<br><b><a href="https://github.com/Blackwellcode/ultra-light-rgb-control">Ultra Light RGB Control</a></b><br>
-Replaces the vendor suite for AIO display and RGB lights. 0.15&nbsp;% CPU and 58&nbsp;MB memory, measured with version 0.2.0 on a Ryzen 7 9800X3D.
+<a href="https://github.com/Blackwellcode/ultima-leveling-xp"><img src="assets/ultima.svg" width="100%" alt="Ultima Leveling XP: current step, bonuses and direction arrow in the game"></a>
+<h3><a href="https://github.com/Blackwellcode/ultima-leveling-xp">Ultima Leveling XP</a></h3>
+From level 1 to 60 in WoW Forever without a second screen: the next step, an arrow and a travel planner. Free on CurseForge and Wago.
 </td>
 <td valign="top">
-<a href="https://github.com/Blackwellcode/BlackwellUI"><img src="assets/BlackwellUI.jpg" alt="BlackwellUI: HUD and run analytics for Azeroth Survivors"></a>
-<br><b><a href="https://github.com/Blackwellcode/BlackwellUI">BlackwellUI</a></b><br>
-Damage meter, run clock, boss schedule and unit frames in one interface. 17 releases, 4,200 downloads (GitHub API, 2026-12-24).
+<a href="https://github.com/Blackwellcode/BlackwellUI"><img src="assets/blackwellui.svg" width="100%" alt="BlackwellUI: unit frames, damage meter, run clock and boss schedule in the game"></a>
+<h3><a href="https://github.com/Blackwellcode/BlackwellUI">BlackwellUI</a></h3>
+The whole HUD for Azeroth Survivors: damage meter, run clock, boss schedule and unit frames, with more than 200 settings in 14 languages.
 </td>
 </tr>
 <tr>
-<td valign="top">
-<a href="https://github.com/Blackwellcode/ultima-leveling-xp"><img src="assets/ultima-leveling-xp.jpg" alt="Ultima Leveling XP: step-by-step leveling routes for WoW Forever"></a>
-<br><b><a href="https://github.com/Blackwellcode/ultima-leveling-xp">Ultima Leveling XP</a></b><br>
-Tells you the next step from level 1 to 60, for Alliance and Horde, with an arrow and a travel planner. Free on CurseForge and Wago.
-</td>
-<td valign="top">
-<a href="https://github.com/Blackwellcode/requiem-desktop"><img src="assets/requiem-desktop.jpg" alt="Requiem: gothic Windows 11 desktop theme"></a>
-<br><b><a href="https://github.com/Blackwellcode/requiem-desktop">Requiem</a></b><br>
-A Windows 11 theme with clock, dock, terminal and prompt in three accent colors. One script applies it, one takes it back.
+<td colspan="2">
+<a href="https://github.com/Blackwellcode/requiem-desktop"><img src="assets/requiem.svg" width="100%" alt="Requiem: a gothic Windows 11 desktop with a large weekday clock"></a>
+<h3><a href="https://github.com/Blackwellcode/requiem-desktop">Requiem</a></h3>
+A gothic Windows 11 desktop with clock, dock, terminal and prompt. One script puts it on, one takes it off again.
 </td>
 </tr>
 </table>
 
-## What I work with
+## How I build
 
-| Area | Tools |
-| :--- | :--- |
-| **Backend and media** | Python, Flask, SQLite, FFmpeg, Streamlink, HLS |
-| **Servers** | Debian and Ubuntu, Nginx, systemd, Docker Compose, GitHub Actions |
-| **Windows** | PowerShell 5.1 and 7, C# with .NET 8, HID and I2C devices |
-| **Game addons** | Lua 5.0 and 5.1 for World of Warcraft clients |
-| **Not on GitHub** | Next.js, TypeScript, self-hosted Supabase (PostgreSQL), Playwright |
+- **Claims are tested.** winsec-audit compares the state of the system before and after each test run. If the script changes anything, [the test fails](https://github.com/Blackwellcode/winsec-audit/blob/main/tests/Test-Smoke.ps1).
+- **Installers are installed.** Every change to StreamVault runs its installer on a [fresh Linux machine](https://github.com/Blackwellcode/streamvault/blob/main/.github/workflows/ci.yml), more than once.
+- **Numbers are measured.** They come from real runs, with version and hardware.
 
-Numbers in my READMEs come from real runs, with version and date.
+I work with Python, Flask, SQLite, FFmpeg, Nginx, Docker and GitHub Actions; Kotlin with Compose; PowerShell and C# on .NET 8; Lua for addons. Outside GitHub also Next.js, TypeScript and PostgreSQL.
+
+If one of these is useful to you, a star helps others find it.
+
+<sub><sup>1</sup> Measured with version 0.2.0 on a Ryzen 7 9800X3D.</sub>
